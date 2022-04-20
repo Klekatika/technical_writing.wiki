@@ -8,3 +8,5 @@ Content content content
 |column 1, row 2 value| column 2, row 2 value| Column 3, row 2 value|
 
 ![image](https://github.com/Klekatika/technical_writing/blob/main/Schools%20Dasboard.PNG)
+
+[test mail to URL label](mailto:ellie.panarettos@gmail.com)
